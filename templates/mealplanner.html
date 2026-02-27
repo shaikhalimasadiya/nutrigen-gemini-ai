@@ -1,0 +1,16 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Meal Planner</title>
+  </head>
+  <body>
+    <h2>Generate Personalized Meal Plan</h2>
+
+    <textarea id="input"></textarea><br /><br />
+    <button onclick="send()">Generate</button>
+
+    <pre id="output"></pre>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+  </body>
+</html>
